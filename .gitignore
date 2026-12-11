@@ -1,0 +1,9 @@
+.idea/
+.vscode/
+.claude/settings.local.json
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+*.bundle
+.verbotene-begriffe
